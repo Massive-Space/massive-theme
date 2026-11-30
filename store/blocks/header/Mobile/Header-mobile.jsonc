@@ -6,7 +6,7 @@
     },
     "children": [
       "popUpContextList",
-      "front-popup",
+      // "front-popup",
       "front-thermometer-header",
       "toggle-layout#store_promo_term",
       "whats-app-widget",

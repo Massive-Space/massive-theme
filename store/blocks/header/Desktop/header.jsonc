@@ -10,7 +10,7 @@
     "title": "Header Desktop",
     "children": [
       "popUpContextList",
-      "front-popup",
+      // "front-popup",
       "front-thermometer-header",
       "front-maintenance",
       "flex-layout.row#info-header-top",
