@@ -1,0 +1,156 @@
+{
+  // ---------------------------------------------------------------------------
+  // Buy Together (massivespacenew.buy-together)
+  //   /compre-juntos      -> full landing (scene + look)
+  //   /compra-el-look     -> product-group only
+  //   /compra-por-escena  -> shoppable-image only
+  // Products are demo items from massivespacenew's catalog.
+  // ---------------------------------------------------------------------------
+
+  // ----- /compre-juntos -------------------------------------------------------
+  "store.custom#compre-juntos": {
+    "blocks": ["disposition-layout#compre-juntos"]
+  },
+
+  "disposition-layout#compre-juntos": {
+    "title": "Disposition Layout - Compre juntos",
+    "children": [
+      "flex-layout.row#bt-hero-banner",
+      "flex-layout.row#bt-rich-text",
+      "flex-layout.row#bt-alternating-content",
+      "flex-layout.row#bt-titles-scene",
+      "flex-layout.row#bt-shoppable-image",
+      "flex-layout.row#bt-product-group"
+    ],
+    "props": {
+      "blockClass": "disposition-layout-landing-buy-together",
+      "disposition": [
+        { "order": 1, "show": true, "__editorItemTitle": "Hero banner" },
+        { "order": 2, "show": true, "__editorItemTitle": "RichText custom" },
+        { "order": 3, "show": true, "__editorItemTitle": "Alternating content section" },
+        { "order": 4, "show": true, "__editorItemTitle": "Titles component" },
+        { "order": 5, "show": true, "__editorItemTitle": "Shoppable image" },
+        { "order": 6, "show": true, "__editorItemTitle": "Product group" }
+      ]
+    }
+  },
+
+  "flex-layout.row#bt-hero-banner": {
+    "title": "hero banner",
+    "children": ["hero-banner#compre-juntos"]
+  },
+  "hero-banner#compre-juntos": {
+    "props": {
+      "desktopImage": "https://massivespacenew.vtexassets.com/assets/vtex.file-manager-graphql/images/bf1ab578-6371-4c40-a68c-cd4ed4b76e46___da498200f6d0cbb0cb803d36568fa0c6.png",
+      "mobileImage": "https://storecomponents.vteximg.com.br/arquivos/Class&Style-mobile.png",
+      "color": "#000000",
+      "title": "Compre juntos",
+      "subtitle": "Arma tu combo ideal",
+      "highlight": "Más productos, mejor precio"
+    }
+  },
+
+  "flex-layout.row#bt-rich-text": {
+    "title": "richText custom",
+    "props": { "blockClass": ["title-center"] },
+    "children": ["rich-text-custom#compre-juntos"]
+  },
+  "rich-text-custom#compre-juntos": {
+    "props": {
+      "text": "Descubre combinaciones pensadas para ti: compra por escena o arma tu propio look y llévate todo en un solo clic."
+    }
+  },
+
+  "flex-layout.row#bt-alternating-content": {
+    "title": "Alternating content section",
+    "children": ["alternating-content-section-component#compre-juntos"]
+  },
+  "alternating-content-section-component#compre-juntos": {
+    "props": {
+      "infoItems": [
+        {
+          "subtitle": "Compra por escena",
+          "outstanding": "Toca cada punto de la imagen",
+          "details": "Explora la escena y descubre los productos que la componen.",
+          "btnText": "Ver escena",
+          "btnLink": "/compra-por-escena",
+          "mediaType": "image",
+          "image": "https://massivespacenew.vteximg.com.br/arquivos/ids/171777-800-auto",
+          "imageLink": "/compra-por-escena",
+          "imageAlt": "Compra por escena"
+        },
+        {
+          "subtitle": "Compra el look",
+          "outstanding": "Arma tu kit",
+          "details": "Selecciona tallas y colores y agrega todo el look al carrito.",
+          "btnText": "Ver look",
+          "btnLink": "/compra-el-look",
+          "mediaType": "image",
+          "image": "https://massivespacenew.vteximg.com.br/arquivos/ids/171177-800-auto",
+          "imageLink": "/compra-el-look",
+          "imageAlt": "Compra el look"
+        }
+      ]
+    }
+  },
+
+  "flex-layout.row#bt-titles-scene": {
+    "title": "titles component",
+    "children": ["titles-component#compre-juntos"]
+  },
+  "titles-component#compre-juntos": {
+    "props": {
+      "color": "#000000",
+      "title": "Inspírate",
+      "subtitle": "Compra por escena",
+      "highlight": "Toca los puntos para ver cada producto"
+    }
+  },
+
+  "flex-layout.row#bt-shoppable-image": {
+    "title": "shoppable image",
+    "children": ["shoppable-image#massive-scene"]
+  },
+
+  "flex-layout.row#bt-product-group": {
+    "title": "product group",
+    "children": ["product-group#massive-look"]
+  },
+
+  // ----- /compra-el-look ------------------------------------------------------
+  "store.custom#compra-el-look": {
+    "blocks": ["flex-layout.row#bt-product-group"]
+  },
+
+  // ----- /compra-por-escena ---------------------------------------------------
+  "store.custom#compra-por-escena": {
+    "blocks": ["flex-layout.row#bt-shoppable-image"]
+  },
+
+  // ----- Shared content -------------------------------------------------------
+  "product-group#massive-look": {
+    "props": {
+      "productsAndSkuIds": [
+        "12347-4905",
+        "12529-5275",
+        "12530-5277",
+        "12533-5285"
+      ]
+    }
+  },
+
+  "shoppable-image#massive-scene": {
+    "props": {
+      "title": "Compra por escena",
+      "mainImageDK": "https://massivespacenew.vtexassets.com/assets/vtex.file-manager-graphql/images/93510b4d-3d29-431a-b652-0342059c7bf7___c40fcf59a40f2a68990c49dec71fd9fc.png",
+      "mainImageMB": "https://storecomponents.vteximg.com.br/arquivos/Class&Style-mobile.png",
+      "hotspotsCoordinates": [
+        { "product": { "productId": 12347, "skuId": 4905 }, "x": 15, "y": 45, "showOnDesktop": true, "showOnMobile": true },
+        { "product": { "productId": 12529, "skuId": 5275 }, "x": 30, "y": 60, "showOnDesktop": true, "showOnMobile": true },
+        { "product": { "productId": 12530, "skuId": 5277 }, "x": 48, "y": 40, "showOnDesktop": true, "showOnMobile": true },
+        { "product": { "productId": 1044, "skuId": 4687 }, "x": 65, "y": 55, "showOnDesktop": true, "showOnMobile": true },
+        { "product": { "productId": 6, "skuId": 12 }, "x": 82, "y": 45, "showOnDesktop": true, "showOnMobile": true }
+      ]
+    }
+  }
+}

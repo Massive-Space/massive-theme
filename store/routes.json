@@ -25,5 +25,14 @@
   },
   "store.custom#form-cambios-y-devoluciones": {
     "path": "/form-cambios-y-devoluciones"
+  },
+  "store.custom#compre-juntos": {
+    "path": "/compre-juntos"
+  },
+  "store.custom#compra-el-look": {
+    "path": "/compra-el-look"
+  },
+  "store.custom#compra-por-escena": {
+    "path": "/compra-por-escena"
   }
 }
